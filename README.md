@@ -1,3 +1,6 @@
+###  The Wanhao-D12 Files and needed Information for this Marlin based Firmware is available [here](Release_Wanhao-D12/README.md)
+---
+
 <p align="center"><img src="buildroot/share/pixmaps/logo/marlin-outrun-nf-500.png" height="250" alt="MarlinFirmware's logo" /></p>
 
 <h1 align="center">Marlin 3D Printer Firmware</h1>
