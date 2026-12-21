@@ -29,3 +29,5 @@ See Marlin [Marlin Git Page](https://github.com/MarlinFirmware)
 
 ### Added 12/2026
 The complete Project Code using the platform.io Tool is part of this Repository
+
+[Buy me a coffee](https://buymeacoffee.com/Dremwilly)
